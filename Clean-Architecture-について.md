@@ -1,5 +1,16 @@
-## Clean Architecture について
 ![Clean Architecture](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
+
+## Clean Architecture の特徴
+#### フレームワーク独立
+アーキテクチャは、ソフトウェアのライブラリに依存しない。フレームワークを道具として使うことを可能にし、システムはフレームワークの限定された制約に縛られない。
+#### テスト可能
+ビジネスルールは、UI、データベース、ウェブサーバー、その他外部の要素なしにテストできる。
+#### UI独立
+ビジネスルールの変更なしに、UIを置き換えられる。
+#### データベース独立
+OracleあるいはSQL Serverを、Mongo, BigTable, CouchDBあるいは他のものと交換することができる。ビジネスルールは、データベースに拘束されない。
+#### 外部機能独立
+ビジネスルールは、単に外側についてなにも知らない。
 ## コンポーネントについて
 ## ディレクトリを分割、管理する方法
 ## 最後に
